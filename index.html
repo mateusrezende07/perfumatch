@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Perfumatch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <!-- LOGO -->
+    <a href="index.html">
+        <img src="imagens/Logo elegante de PerfumeMatch.png" class="logo">
+    </a>
+
+    <!-- TÍTULO -->
+    <h1 class="titulo">PERFUMATCH</h1>
+
+    <!-- BARRA DE PESQUISA -->
+    <div class="search-container">
+        <input type="text" id="searchBar" placeholder="Pesquisar perfume...">
+        <button class="search-btn">🔍</button>
+    </div>
+
+</header>
+
+<!-- MENUS -->
+<div class="menus">
+
+    <div class="dropdown">
+        <button class="dropbtn" onclick="toggleDropdown('tipos')">
+            Tipos de Perfumaria
+        </button>
+
+        <div id="tipos" class="dropdown-content">
+            <a href="tipos/arabe.html">Árabe</a>
+            <a href="tipos/nacional.html">Nacional</a>
+            <a href="tipos/importado.html">Importado</a>
+            <a href="tipos/nicho.html">Nicho</a>
+        </div>
+    </div>
+
+    <div class="dropdown">
+        <button class="dropbtn" onclick="toggleDropdown('ocasiao')">
+            Ocasião
+        </button>
+
+        <div id="ocasiao" class="dropdown-content">
+            <a href="ocasiao/trabalho.html">Trabalho</a>
+            <a href="ocasiao/escola.html">Escola</a>
+            <a href="ocasiao/encontro.html">Encontro</a>
+            <a href="ocasiao/festas.html">Festas</a>
+            <a href="ocasiao/academia.html">Academia</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Descubra sua assinatura olfativa</h2>
+    <p>Encontre o perfume ideal para cada momento.</p>
+</section>
+
+<!-- NOVOS LANÇAMENTOS -->
+<section class="novos">
+    <h2>🔥 Novos Lançamentos</h2>
+</section>
+
+<!-- SLIDESHOW MAIOR -->
+<div class="slideshow-container">
+
+    <div class="slide fade">
+        <img src="imagens/swyporwerfully.jfif">
+    </div>
+
+    <div class="slide fade">
+        <img src="imagens/phantominred.jfif">
+    </div>
+
+    <div class="slide fade">
+        <img src="imagens/lemaleinblue.webp">
+    </div>
+
+    <div class="slide fade">
+        <img src="imagens/purplemelancholia.jpg">
+    </div>
+
+    <div class="slide fade">
+        <img src="imagens/yicedcologne.webp">
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

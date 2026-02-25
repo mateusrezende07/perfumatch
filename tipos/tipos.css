@@ -1,0 +1,151 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #05070d 0%, #0a0f1f 40%, #000 100%);
+    color:#00aaff;
+    min-height:100vh;
+}
+
+/* HEADER FIXO */
+.header-fixo{
+    position: sticky;
+    top:0;
+    width:100%;
+    background: rgba(5,7,13,0.95);
+    backdrop-filter: blur(8px);
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:15px 60px;
+    z-index:999;
+    border-bottom:1px solid #00aaff;
+}
+
+/* LOGO */
+.logo{
+    width:150px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.logo:hover{
+    transform:scale(1.05);
+}
+
+/* TITULO LED */
+.titulo{
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+    font-size:34px;
+    letter-spacing:4px;
+    animation: led 6s infinite alternate;
+}
+
+@keyframes led{
+    0%{
+        color:#00aaff;
+        text-shadow:0 0 5px #00aaff,0 0 15px #0088ff;
+    }
+    50%{
+        color:#00ffff;
+        text-shadow:0 0 5px #00ffff,0 0 15px #00ccff;
+    }
+    100%{
+        color:#7a5cff;
+        text-shadow:0 0 5px #7a5cff,0 0 15px #5f3cff;
+    }
+}
+
+/* PESQUISA */
+.search-container{
+    display:flex;
+    align-items:center;
+}
+
+#searchBar{
+    padding:12px 18px;
+    width:300px;
+    border-radius:25px 0 0 25px;
+    border:1px solid #00aaff;
+    background:#0a0f1f;
+    color:#00ccff;
+    outline:none;
+    font-size:14px;
+}
+
+.search-btn{
+    padding:12px 18px;
+    border-radius:0 25px 25px 0;
+    border:1px solid #00aaff;
+    border-left:none;
+    background:#001f3f;
+    color:#00ffff;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.search-btn:hover{
+    background:#003366;
+}
+
+/* TOPO */
+.topo{
+    text-align:center;
+    margin:50px 0 30px 0;
+}
+
+.topo h2{
+    font-size:28px;
+    margin-bottom:10px;
+    color:#00ccff;
+}
+
+.topo p{
+    font-size:14px;
+    color:#0088aa;
+}
+
+/* GRID */
+.grid-perfumes{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:30px;
+    padding:0 100px 80px 100px;
+}
+
+/* CARD */
+.card{
+    background:#0a0f1f;
+    border:1px solid #00aaff;
+    border-radius:15px;
+    text-decoration:none;
+    text-align:center;
+    padding:15px;
+    transition:0.3s;
+    display:block;
+}
+
+.card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:12px;
+}
+
+.card span{
+    display:block;
+    font-size:14px;
+    color:#00ccff;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 0 20px rgba(0,170,255,0.5);
+}
